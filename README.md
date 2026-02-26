@@ -51,6 +51,11 @@ This will:
 - Generate SVG files in `output/svg/`
 - Generate PNG files in `output/png/`
 
+**Note**: The build script requires a Chromium browser installation. If you're running in a headless environment (like CI/CD), you can:
+- Use the web viewer (`npm start`) which renders diagrams directly in the browser using the Mermaid CDN
+- Use the [Mermaid Live Editor](https://mermaid.live/) to export individual diagrams
+- Install the required browser dependencies for your environment
+
 ## 📁 Directory Structure
 
 ```
