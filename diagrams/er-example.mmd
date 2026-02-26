@@ -1,0 +1,22 @@
+erDiagram
+    CUSTOMER ||--o{ ORDER : places
+    ORDER ||--|{ LINE-ITEM : contains
+    CUSTOMER }|..|{ DELIVERY-ADDRESS : uses
+    
+    CUSTOMER {
+        string customer_id
+        string name
+        string email
+    }
+    
+    ORDER {
+        string order_id
+        date order_date
+        decimal total
+    }
+    
+    LINE-ITEM {
+        string item_id
+        int quantity
+        decimal price
+    }

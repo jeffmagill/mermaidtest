@@ -1,0 +1,8 @@
+flowchart TD
+    A[Start] --> B{Is it working?}
+    B -->|Yes| C[Great!]
+    B -->|No| D[Debug]
+    D --> E[Fix Issues]
+    E --> B
+    C --> F[Deploy]
+    F --> G[End]

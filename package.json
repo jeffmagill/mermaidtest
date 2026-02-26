@@ -1,0 +1,23 @@
+{
+  "name": "mermaid-visualization-hub",
+  "version": "1.0.0",
+  "description": "Central repository for building, storing, and hosting Mermaid visualizations",
+  "main": "index.js",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "serve": "node scripts/serve.js",
+    "start": "npm run serve"
+  },
+  "keywords": [
+    "mermaid",
+    "diagrams",
+    "documentation",
+    "visualization"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@mermaid-js/mermaid-cli": "^10.6.1"
+  },
+  "devDependencies": {}
+}
